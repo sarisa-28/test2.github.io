@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8" />
+  <title>ตรวจสอบข้อมูลการสมัคร</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>ตรวจสอบข้อมูลการสมัคร</h1>
+    <form id="checkForm">
+      <label>กรอกรหัสประชาชน 13 หลัก
+        <input type="text" id="citizenId" maxlength="13" required>
+      </label>
+      <button type="submit" class="primary">เข้าสู่ระบบ</button>
+      <p id="status"></p>
+    </form>
+  </div>
+  <script src="main.js"></script>
+</body>
+</html>
